@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-portrait",
+      "description": "Professional portrait of Ranjima K",
+      "imageUrl": "https://images.unsplash.com/photo-1655249481446-25d575f1c054?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cHJvZmVzc2lvbmFsJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzcyMjU2Nzc2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "project-inventory",
+      "description": "Smart Inventory System",
+      "imageUrl": "https://images.unsplash.com/photo-1727413434026-0f8314c037d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxpbnZlbnRvcnklMjBzeXN0ZW18ZW58MHx8fHwxNzcyMjk3MTA4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "inventory system"
+    },
+    {
+      "id": "project-chat",
+      "description": "Real-time Chat App",
+      "imageUrl": "https://images.unsplash.com/photo-1684132925971-31c258718bd1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjaGF0JTIwYXBwbGljYXRpb258ZW58MHx8fHwxNzcyMjc4OTU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chat application"
+    },
+    {
+      "id": "project-sales",
+      "description": "Predictive Sales Model",
+      "imageUrl": "https://images.unsplash.com/photo-1758691736542-c437fea2c673?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzYWxlcyUyMGNoYXJ0fGVufDB8fHx8MTc3MjI5NzEwOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sales chart"
+    },
+    {
+      "id": "project-fittrack",
+      "description": "FitTrack Mobile App",
+      "imageUrl": "https://images.unsplash.com/photo-1434494878577-86c23bcb06b9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmaXRuZXNzJTIwYXBwfGVufDB8fHx8MTc3MjI5NzEwOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fitness app"
+    },
+    {
+      "id": "project-portfolio",
+      "description": "Portfolio V1",
+      "imageUrl": "https://images.unsplash.com/photo-1760071744047-5542cbfda184?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwb3J0Zm9saW8lMjBkZXNpZ258ZW58MHx8fHwxNzcyMjk3MTA4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "portfolio design"
+    },
+    {
+      "id": "project-bot",
+      "description": "Discord Task Bot",
+      "imageUrl": "https://images.unsplash.com/photo-1574071744270-6b1c3fae0e4c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxkaXNjb3JkJTIwYm90fGVufDB8fHx8MTc3MjI5NzEwOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "discord bot"
+    },
+    {
+      "id": "project-ecommerce",
+      "description": "E-Commerce Microservices",
+      "imageUrl": "https://images.unsplash.com/photo-1706535849689-59e888460d10?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxhcmNoaXRlY3R1cmUlMjBkaWFncmFtfGVufDB8fHx8MTc3MjI5NzEwOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "architecture diagram"
+    }
+  ]
 }
